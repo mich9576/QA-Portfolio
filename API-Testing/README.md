@@ -40,3 +40,7 @@ All 23 assertions passed during the collection run.
 
 JSONPlaceholder is a training API.
 Data modifications are simulated.
+
+## Test Execution Evidence
+
+![Postman Test Results](Test-Results.png)
